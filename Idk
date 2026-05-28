@@ -1,0 +1,87 @@
+local TDS = loadstring(game:HttpGet("https://raw.githubusercontent.com/DuxiiT/auto-strat/refs/heads/main/Library.lua"))()
+
+TDS:Loadout("Pyromancer", "Crook Boss", "None", "None", "None")
+TDS:Mode("Hardcore")
+TDS:GameInfo("Crossroads", {})
+
+
+-- [ Wave 1 ] --
+TDS:VoteSkip(1)
+
+-- [ Wave 2 ] --
+TDS:VoteSkip(2)
+
+-- [ Wave 3 ] --
+TDS:VoteSkip(3)
+TDS:Place("Pyromancer", 4.614617824554443, 0.9999992251396179, 4.671682834625244)
+
+-- [ Wave 4 ] --
+TDS:VoteSkip(4)
+TDS:Upgrade(1)
+
+-- [ Wave 5 ] --
+TDS:VoteSkip(5)
+
+-- [ Wave 6 ] --
+TDS:VoteSkip(6)
+
+-- [ Wave 7 ] --
+TDS:VoteSkip(7)
+TDS:Upgrade(1)
+
+-- [ Wave 8 ] --
+TDS:VoteSkip(8)
+
+-- [ Wave 9 ] --
+TDS:VoteSkip(9)
+
+-- [ Wave 10 ] --
+TDS:VoteSkip(10)
+TDS:Place("Crook Boss", 10.453201293945312, 0.9999985098838806, 8.90661907196045)
+
+-- [ Wave 11 ] --
+TDS:VoteSkip(11)
+
+-- [ Wave 12 ] --
+TDS:Upgrade(2)
+TDS:VoteSkip(12)
+
+-- [ Wave 13 ] --
+TDS:VoteSkip(13)
+
+-- [ Wave 14 ] --
+TDS:VoteSkip(14)
+TDS:Place("Crook Boss", 7.256704330444336, 0.9999985694885254, 8.645731925964355)
+
+-- [ Wave 15 ] --
+TDS:VoteSkip(15)
+TDS:Upgrade(3)
+
+-- [ Wave 16 ] --
+TDS:VoteSkip(16)
+
+-- [ Wave 17 ] --
+TDS:Place("Crook Boss", 10.31829833984375, 0.9999979734420776, 12.187984466552734)
+
+-- [ Wave 18 ] --
+TDS:VoteSkip(18)
+TDS:Upgrade(4)
+
+-- [ Wave 19 ] --
+TDS:VoteSkip(19)
+TDS:Place("Crook Boss", 6.951152324676514, 0.9999980330467224, 11.952205657958984)
+
+-- [ Wave 20 ] --
+TDS:VoteSkip(20)
+TDS:Upgrade(5)
+
+-- [ Wave 21 ] --
+TDS:VoteSkip(21)
+
+-- [ Wave 22 ] --
+TDS:Upgrade(1)
+TDS:VoteSkip(22)
+
+-- [ Wave 23 ] --
+TDS:VoteSkip(23)
+TDS:Upgrade(3)
